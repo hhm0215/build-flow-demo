@@ -1,0 +1,1 @@
+const T=["BIDDING","IN_PROGRESS","SETTLING","WARRANTY","COMPLETED"],n=["IN_PROGRESS","BIDDING"];function t(S,I){return S===I?!0:S==="BIDDING"?I==="IN_PROGRESS":I!=="BIDDING"}export{n as I,T as S,t as c};
