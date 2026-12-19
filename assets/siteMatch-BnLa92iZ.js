@@ -1,0 +1,1 @@
+function i(e){return e.trim().replace(/\s+/g," ").toLowerCase()}function o(e,t){if(!e||!t)return null;const n=i(t);if(!n)return null;const r=e.filter(a=>!a.archivedAt&&i(a.siteName)===n);return r.length===1?r[0]:null}function u(e,t){const n=i(t);return(e??[]).some(r=>i(r.siteName)===n)}export{o as f,u as h};
