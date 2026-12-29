@@ -1,0 +1,1 @@
+import{r as e}from"./vendor-react-B6IodEaQ.js";const l={table:a=>e.createElement("table",{...a,className:"bf-card-table"})},c=a=>()=>({"data-label":a}),r=a=>()=>({"data-cell":a});export{l as C,c as a,r as c};
