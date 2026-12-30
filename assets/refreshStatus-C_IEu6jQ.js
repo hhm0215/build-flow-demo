@@ -1,1 +1,0 @@
-const $=n=>n.replace("T"," ").slice(0,16);function d(n,t,r){if(!t)return`${n}: 확인 중`;const a=t.fileUntil??t.dataUntil;return t.lastUploadedAt?`${n} ${$(t.lastUploadedAt)}에 올림${a?` · ${a} ${r}까지`:""}`:t.dataUntil?`${n} 올린 기록 없음 · 앱에는 ${t.dataUntil} ${r}까지`:`${n} 자료 없음`}export{d};
