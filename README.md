@@ -5,6 +5,6 @@
 
 데모: https://hhm0215.github.io/build-flow-demo/
 
-이 저장소에는 빌드된 화면 파일만 있습니다.
+이 저장소에는 빌드된 화면 파일과 설계 요약([ARCHITECTURE.md](ARCHITECTURE.md))만 있습니다. 소스 코드는 비공개입니다.
 
 © 2026 한혜민 (hhan010215@gmail.com). All rights reserved. 자세한 내용은 LICENSE를 보세요.
