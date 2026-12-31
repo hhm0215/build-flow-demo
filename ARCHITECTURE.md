@@ -33,7 +33,7 @@
 | 백엔드 | Java 17, Spring Boot 3.3, Spring Cloud 2023 (Gateway·Eureka·Config·OpenFeign), JPA, Gradle 멀티프로젝트 |
 | 메시지 | Kafka (KRaft) |
 | 저장 | MySQL 8 (서비스별 스키마), Redis 7 |
-| 프론트 | React 18, TypeScript, Vite, Ant Design, Zustand, TanStack Query, MSW |
+| 프론트 | React 18, TypeScript, Vite, Ant Design, AG Grid Community(목록 표), Zustand, TanStack Query, MSW |
 | AI | Claude API (챗봇의 도구 호출), 로컬 모델 (문서 판독) |
 | 실행 | Docker Compose 풀스택 |
 
